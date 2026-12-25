@@ -1,0 +1,562 @@
+:root {
+    --primary: #4CAF4F;
+    --dark: #263238;
+    --grey: #717171;
+    --light-grey: #F5F7FA;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--grey);
+    background-color: var(--white);
+}
+
+h1, h2, h3, h4 {
+    color: var(--dark);
+    font-weight: 600;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.section-padding {
+    padding: 65px 0;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+.navbar .nav-link {
+    color: var(--dark);
+    font-size: 15px;
+    margin: 0 8px;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--primary);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.login-link {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.btn-green {
+    background-color: var(--primary);
+    color: white;
+    border: 1px solid #28CB8B;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-green:hover {
+    background-color: #43A046;
+    border-color: #43A046;
+    color: white;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero-section {
+    background-color: var(--light-grey);
+    padding: 65px 0 45px;
+}
+
+.hero-text h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: var(--primary);
+    display: block;
+}
+
+.hero-text p {
+    margin-bottom: 28px;
+    font-size: 16px;
+}
+
+.hero-image {
+    max-width: 100%;
+    max-height: 380px;
+}
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 45px;
+}
+
+.slider-dots span {
+    width: 9px;
+    height: 9px;
+    background-color: #B8EBCF;
+    border-radius: 50%;
+}
+
+.slider-dots .active-dot {
+    background-color: var(--primary);
+}
+
+
+/* ================= CLIENTS SECTION ================= */
+
+.clients-section h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.clients-section p {
+    margin-bottom: 35px;
+}
+
+.client-logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.client-logos img {
+    width: 65px;
+    height: 55px;
+    object-fit: contain;
+}
+
+
+/* ================= COMMUNITY SECTION ================= */
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 40px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    font-size: 15px;
+}
+
+.community-card {
+    height: 100%;
+    text-align: center;
+    padding: 28px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(171, 190, 209, 0.30);
+    background-color: white;
+}
+
+.community-card img {
+    width: 65px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 18px;
+}
+
+.community-card h3 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.community-card p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+
+/* ================= FEATURE SECTIONS ================= */
+
+.feature-section {
+    background-color: white;
+}
+
+.feature-image {
+    max-width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+}
+
+.feature-content {
+    padding: 20px 35px;
+}
+
+.feature-content h2 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.feature-content p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* ================= BUSINESS STATISTICS ================= */
+
+.business-section {
+    background-color: var(--light-grey);
+}
+
+.business-text h2 {
+    font-size: 34px;
+    line-height: 1.3;
+}
+
+.business-text h2 span {
+    color: var(--primary);
+}
+
+.business-text p {
+    margin-top: 12px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.stat-item img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.stat-item h3 {
+    font-size: 25px;
+    margin-bottom: 2px;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* ================= TESTIMONIAL SECTION ================= */
+
+.testimonial-section {
+    background-color: var(--light-grey);
+}
+
+.testimonial-image {
+    max-width: 100%;
+    max-height: 320px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.testimonial-content p {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.testimonial-content h4 {
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.testimonial-content span {
+    font-size: 14px;
+}
+
+.testimonial-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.mini-logos {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.mini-logos img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.testimonial-bottom a {
+    color: #239e6b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* ================= BLOG SECTION ================= */
+
+.blog-section {
+    background-color: white;
+}
+
+.blog-section .section-heading p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.blog-card {
+    position: relative;
+    height: 100%;
+    padding-bottom: 85px;
+}
+
+.blog-card > img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.blog-card-content {
+    position: absolute;
+    left: 6%;
+    right: 6%;
+    bottom: 0;
+    min-height: 145px;
+    padding: 22px 15px;
+    text-align: center;
+    background-color: var(--light-grey);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(171, 190, 209, 0.35);
+}
+
+.blog-card-content h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.blog-card-content a {
+    color: #239e6b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* ================= BOTTOM CALL TO ACTION ================= */
+
+.cta-section {
+    background-color: var(--light-grey);
+}
+
+.cta-section h2 {
+    font-size: 42px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer-section {
+    background-color: var(--dark);
+    color: white;
+    padding: 60px 0;
+}
+
+.footer-logo {
+    width: 150px;
+    margin-bottom: 28px;
+    /* If your logo is dark, export a white version for the footer */
+}
+
+.copyright-text {
+    color: #D9DBE1;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.footer-section h4 {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.footer-section a {
+    display: block;
+    color: #D9DBE1;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 13px;
+}
+
+.footer-section a:hover {
+    color: var(--primary);
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3B464C;
+    border-radius: 50%;
+    color: white;
+    margin: 0;
+}
+
+.subscribe-form {
+    display: flex;
+    background-color: #3B464C;
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.subscribe-form input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+    color: white;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.subscribe-form input::placeholder {
+    color: #D9DBE1;
+}
+
+.subscribe-form button {
+    padding: 0 15px;
+    color: white;
+    background: transparent;
+    border: none;
+}
+
+
+/* ================= TABLET RESPONSIVE DESIGN ================= */
+
+@media (max-width: 991px) {
+
+    .hero-text h1 {
+        font-size: 45px;
+    }
+
+    .nav-buttons {
+        margin-top: 15px;
+    }
+
+    .feature-content {
+        padding: 25px 10px;
+    }
+
+    .business-text {
+        margin-bottom: 30px;
+    }
+
+    .testimonial-content {
+        margin-top: 30px;
+    }
+}
+
+
+/* ================= MOBILE RESPONSIVE DESIGN ================= */
+
+@media (max-width: 576px) {
+
+    .section-padding {
+        padding: 45px 0;
+    }
+
+    .hero-section {
+        padding: 45px 0 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-image {
+        margin-top: 35px;
+        max-height: 280px;
+    }
+
+    .clients-section h2,
+    .section-heading h2,
+    .feature-content h2,
+    .business-text h2 {
+        font-size: 27px;
+    }
+
+    .client-logos {
+        justify-content: center;
+    }
+
+    .community-card {
+        padding: 25px 18px;
+    }
+
+    .feature-content {
+        padding: 25px 5px;
+    }
+
+    .stat-item h3 {
+        font-size: 21px;
+    }
+
+    .testimonial-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .mini-logos {
+        gap: 12px;
+    }
+
+    .blog-card > img {
+        height: 220px;
+    }
+
+    .cta-section h2 {
+        font-size: 30px;
+    }
+
+    .footer-section {
+        padding: 45px 0;
+    }
+}
